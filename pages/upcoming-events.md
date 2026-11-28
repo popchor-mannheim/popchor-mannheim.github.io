@@ -28,6 +28,9 @@ Datum: **6.3 & 7.3 2027** <br>
 Ort: *Kulturkirche Epiphanias, Andreas-Hofer-Straße 37, 68259 Mannheim-Feudenheim* <br/><br/>
 
 Wir sind zurück in der Kulturkirche Epiphanias und freuen uns nach 1 1/2 Jahren wieder ein komplettes Chorkonzert mit vielen Highlights zu präsentieren!
+
+**Tickets [online](https://www.eventbrite.de/e/feels-like-home-popchor-mannheim-tickets-2005204945972) und bei jedem Chormitglied!**
+
 <br><br>
 <small>Änderungen jederzeit vorbehalten.<small>
 </div>
