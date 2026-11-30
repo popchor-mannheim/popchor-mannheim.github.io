@@ -24,7 +24,7 @@ Lust dem Popchor etwas näher zu kommen? Im Gesprächeformat "Mannheimer Stadtge
 ![Stimmung machen](assets/images/upcoming-events-2.avif)
 
 ### Feels Like Home
-Datum: **6.3 & 7.3 2027** <br>
+Datum: **6.3.2027 19 Uhr & 7.3.2027 17 Uhr** <br>
 Ort: *Kulturkirche Epiphanias, Andreas-Hofer-Straße 37, 68259 Mannheim-Feudenheim* <br/><br/>
 
 Was bedeutet Heimat für dich? Ein vertrauter Mensch, ein Ort, ein Gefühl von Geborgenheit oder einfach ein Lied, das dich mitten ins Herz trifft?
