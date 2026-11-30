@@ -27,7 +27,11 @@ Lust dem Popchor etwas näher zu kommen? Im Gesprächeformat "Mannheimer Stadtge
 Datum: **6.3 & 7.3 2027** <br>
 Ort: *Kulturkirche Epiphanias, Andreas-Hofer-Straße 37, 68259 Mannheim-Feudenheim* <br/><br/>
 
-Wir sind zurück in der Kulturkirche Epiphanias und freuen uns nach 1 1/2 Jahren wieder ein komplettes Chorkonzert mit vielen Highlights zu präsentieren!
+Was bedeutet Heimat für dich? Ein vertrauter Mensch, ein Ort, ein Gefühl von Geborgenheit oder einfach ein Lied, das dich mitten ins Herz trifft?
+
+Komm mit auf eine musikalische Reise durch die vielen Facetten von Zuhause: Erinnerungen, Verbundenheit, Sehnsucht und das unbezahlbare Gefühl, angekommen zu sein!
+
+Mit jeder Menge Energie und Herzblut bringen wir moderne Popsongs, gefühlvolle Balladen und eigene Arrangements auf die Bühne. Die Liveband „Lewczuk & Friends" steht wieder an unserer Seite und sorgt für einen Abend voller Emotionen, starker Stimmen und Gänsehautmomente. Das willst du nicht verpassen!
 
 **Tickets [online](https://www.eventbrite.de/e/feels-like-home-popchor-mannheim-tickets-2005204945972) und bei jedem Chormitglied!**
 
